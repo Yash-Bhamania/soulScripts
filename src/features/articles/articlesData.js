@@ -9,7 +9,7 @@ const articlesData = [
     date: "December 2026",
     description:
       "Understanding ourselves is the first step towards meaningful personal growth.",
-    image: "/images/articles/articles2.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles2.png`,
     content: [
       {
         heading: "The Importance of Reflection",
@@ -29,7 +29,7 @@ const articlesData = [
     date: "December 2026",
     description:
       "Explore the importance of empathy, understanding and meaningful connections.",
-    image: "/images/articles/articles3.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles3.png`,
     content: [
       {
         heading: "The Value of Understanding",
@@ -49,7 +49,7 @@ const articlesData = [
     date: "December 2026",
     description:
       "A thoughtful exploration of life's experiences and deeper meaning.",
-    image: "/images/articles/articles2.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles2.png`,
     content: [
       {
         heading: "Discovering a Deeper Meaning",

@@ -9,7 +9,7 @@ const AboutBiography = () => {
         <div className="about-biography__wrapper">
           <div className="about-biography__image">
             <img
-              src="/public/images/author-portrait.png"
+              src={`${import.meta.env.BASE_URL}images/author-portrait.png`}
               alt="Portrait of the author"
             />
           </div>
