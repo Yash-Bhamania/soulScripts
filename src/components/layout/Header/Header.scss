@@ -1,0 +1,219 @@
+
+.header {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  background-color: var(--color-background);
+  border-bottom: 1px solid var(--color-border);
+
+  &__inner {
+    position: relative;
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+  }
+
+  // Logo
+  &__logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color var(--transition-base);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--color-primary);
+    }
+  }
+
+  // Navigation
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-5);
+  }
+
+  &__link {
+    position: relative;
+    padding-block: var(--space-2);
+    font-size: 0.85rem;
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color var(--transition-base);
+
+    &:hover,
+    &--active {
+      color: var(--color-primary);
+    }
+
+    &--active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--color-primary);
+      border-radius: var(--radius-pill);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 4px;
+    }
+  }
+
+  // Explore Books CTA
+  &__action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    font-weight: var(--font-weight-medium);
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color var(--transition-base);
+
+    &:hover {
+      background-color: var(--color-text);
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--color-accent);
+      outline-offset: 3px;
+    }
+
+    &--desktop {
+      display: inline-flex;
+    }
+
+    &--mobile {
+      display: none;
+    }
+  }
+
+  // Mobile Menu Toggle
+  &__menu-toggle {
+    display: none;
+    width: 40px;
+    height: 40px;
+    padding: 9px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+    cursor: pointer;
+
+    span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      margin-block: 5px;
+      background-color: var(--color-text);
+      border-radius: var(--radius-pill);
+      transition:
+        transform var(--transition-base),
+        opacity var(--transition-fast);
+    }
+
+    &--open {
+      span:first-child {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+      }
+
+      span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 3px;
+    }
+  }
+
+  // Mobile Responsive
+  @media (max-width: 767px) {
+    &__inner {
+      min-height: 64px;
+    }
+
+    // Mobile Navigation Panel
+    &__nav {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      z-index: 10;
+
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: var(--space-2);
+
+      padding: var(--space-4);
+      background-color: var(--color-background);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-soft);
+
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-8px);
+
+      transition:
+        opacity var(--transition-base),
+        visibility var(--transition-base),
+        transform var(--transition-base);
+
+      &--open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+    }
+
+    // Mobile Navigation Links
+    &__link {
+      display: block;
+      padding: var(--space-3);
+      font-size: 0.95rem;
+
+      &--active::after {
+        display: none;
+      }
+    }
+
+    // CTA Visibility
+    &__action {
+      &--desktop {
+        display: none;
+      }
+
+      &--mobile {
+        display: inline-flex;
+        align-self: flex-start;
+        margin-top: var(--space-2);
+      }
+    }
+
+    // Hamburger Button
+    &__menu-toggle {
+      display: block;
+    }
+  }
+}

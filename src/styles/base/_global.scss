@@ -1,0 +1,45 @@
+
+// @use "../abstracts" as styles;
+
+// ========================================
+// ROOT & DOCUMENT
+// ========================================
+
+html {
+  min-width: 320px;
+  background-color: var(--color-background);
+}
+
+body {
+  min-width: 320px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+// ========================================
+// GLOBAL CONTAINER
+// ========================================
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+}
+
+// ========================================
+// COMMON ELEMENTS
+// ========================================
+
+// img {
+//   object-fit: cover;
+// }
+
+button {
+  color: inherit;
+}
+
+::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}

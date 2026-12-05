@@ -1,0 +1,83 @@
+
+@use "../abstracts/variables" as vars;
+
+:root {
+  // ========================================
+  // COLORS
+  // ========================================
+
+  --color-primary: #8EAD91;
+  --color-primary-light: #E5F0E5;
+  --color-accent: #C5AA78;
+
+  --color-background: #F8F7EF;
+  --color-surface: #FFFFFF;
+
+  --color-text: #454B43;
+  --color-text-muted: #6B7469;
+
+  --color-border: #B7CDB6;
+
+
+  // ========================================
+  // TYPOGRAPHY
+  // ========================================
+
+  --font-body: #{vars.$font-family-body};
+  --font-heading: #{vars.$font-family-heading};
+
+  --font-size-base: #{vars.$font-size-base};
+  --font-size-h1: #{vars.$font-size-h1};
+  --font-size-h2: #{vars.$font-size-h2};
+  --font-size-h3: #{vars.$font-size-h3};
+
+  --line-height-base: #{vars.$line-height-base};
+  --line-height-heading: #{vars.$line-height-heading};
+
+  --font-weight-regular: #{vars.$font-weight-regular};
+  --font-weight-medium: #{vars.$font-weight-medium};
+  --font-weight-bold: #{vars.$font-weight-bold};
+
+
+  // ========================================
+  // SPACING
+  // ========================================
+
+  @each $step, $value in vars.$spacing-scale {
+    --space-#{$step}: #{$value};
+  }
+
+
+  // ========================================
+  // LAYOUT
+  // ========================================
+
+  --container-width: #{vars.$container-max-width};
+  --container-gutter: #{vars.$container-gutter};
+
+
+  // ========================================
+  // BORDER RADIUS
+  // ========================================
+
+  --radius-sm: #{vars.$radius-small};
+  --radius-md: #{vars.$radius-medium};
+  --radius-lg: #{vars.$radius-large};
+  --radius-pill: #{vars.$radius-pill};
+
+
+  // ========================================
+  // SHADOWS
+  // ========================================
+
+  --shadow-soft: #{vars.$shadow-soft};
+  --shadow-medium: #{vars.$shadow-medium};
+
+
+  // ========================================
+  // TRANSITIONS
+  // ========================================
+
+  --transition-fast: #{vars.$transition-fast};
+  --transition-base: #{vars.$transition-base};
+}

@@ -1,0 +1,120 @@
+
+.articles-list {
+  padding: 5rem 0;
+  background-color: var(--color-surface);
+
+  &__header {
+    max-width: 850px;
+    margin: 0 auto 3rem;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin-bottom: 1.25rem;
+    color: var(--color-text);
+  }
+
+  &__description {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+    transition:
+      transform var(--transition-base),
+      box-shadow var(--transition-base);
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-medium);
+    }
+  }
+
+  &__category {
+    align-self: flex-start;
+    margin-bottom: 1.25rem;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  &__card-title {
+    margin-bottom: 1rem;
+    color: var(--color-text);
+    font-size: 1.35rem;
+    line-height: 1.4;
+  }
+
+  &__card-description {
+    margin-bottom: 1.5rem;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+  }
+
+  &__read-more {
+    margin-top: auto;
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+}
+
+// Tablet
+@media (max-width: 900px) {
+  .articles-list {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 600px) {
+  .articles-list {
+    padding: 3.5rem 0;
+
+    &__header {
+      margin-bottom: 2rem;
+    }
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    &__card {
+      padding: 1.5rem;
+    }
+
+    &__card-title {
+      font-size: 1.2rem;
+    }
+
+    &__description {
+      font-size: 0.95rem;
+    }
+  }
+}

@@ -1,0 +1,91 @@
+
+.about-author {
+  width: 100%;
+  min-height: 370px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(248, 247, 239, 0.98) 0%,
+      rgba(248, 247, 239, 0.92) 34%,
+      rgba(248, 247, 239, 0.55) 52%,
+      rgba(248, 247, 239, 0.05) 75%
+    ),
+    url("/images/Author.png");
+
+  background-size: cover;
+  background-position: center 15%;
+  background-repeat: no-repeat;
+
+  &__content {
+    width: 100%;
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+  }
+
+  &__text {
+    max-width: 480px;
+    padding-block: var(--space-10);
+  }
+
+  &__title {
+    margin-bottom: var(--space-4);
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    line-height: var(--line-height-heading);
+  }
+
+  &__description {
+    max-width: 430px;
+    margin-bottom: var(--space-4);
+    color: var(--color-text);
+    font-size: 1.125rem;
+    line-height: var(--line-height-base);
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-text);
+    font-weight: var(--font-weight-bold);
+    transition: color var(--transition-base);
+
+    &:hover {
+      color: var(--color-primary);
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .about-author {
+    min-height: 400px;
+    background-position: 62% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(248, 247, 239, 0.95) 0%,
+        rgba(248, 247, 239, 0.82) 55%,
+        rgba(248, 247, 239, 0.25) 100%
+      ),
+      url("/images/Author.png");
+
+    &__content {
+      min-height: 400px;
+    }
+
+    &__text {
+      max-width: 85%;
+      padding-block: var(--space-8);
+    }
+
+    &__description {
+      font-size: 1rem;
+    }
+  }
+}

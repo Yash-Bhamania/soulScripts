@@ -1,0 +1,47 @@
+
+@use "sass:map";
+@use "./variables" as vars;
+
+
+// ========================================
+// RESPONSIVE BREAKPOINTS
+// ========================================
+
+@mixin respond-to($device) {
+  @if map.has-key(vars.$breakpoints, $device) {
+    @media (min-width: map.get(vars.$breakpoints, $device)) {
+      @content;
+    }
+  } @else {
+    @error "Unknown breakpoint: #{$device}. Check the breakpoints map.";
+  }
+}
+
+
+// ========================================
+// FLEXBOX
+// ========================================
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+// ========================================
+// CONTAINER
+// ========================================
+
+@mixin container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+}

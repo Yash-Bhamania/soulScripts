@@ -1,0 +1,10 @@
+@use "sass:map";
+@use "./variables" as vars;
+
+@function spacing($step) {
+  @if not map.has-key(vars.$spacing-scale, $step) {
+    @error "Unknown spacing step `#{$step}`.";
+  }
+
+  @return map.get(vars.$spacing-scale, $step);
+}

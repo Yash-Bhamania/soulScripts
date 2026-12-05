@@ -1,0 +1,40 @@
+
+.professional-background {
+  padding: 5rem 0;
+  background-color: var(--color-background);
+
+  &__content {
+    max-width: 850px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+  }
+
+  &__description {
+    color: var(--color-text-muted);
+    line-height: 1.9;
+  }
+}
+
+@media (max-width: 767px) {
+  .professional-background {
+    padding: 3.5rem 0;
+
+    &__description {
+      font-size: 0.95rem;
+    }
+  }
+}

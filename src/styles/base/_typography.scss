@@ -1,0 +1,80 @@
+
+// @use "../abstracts" as styles;
+
+// ========================================
+// BODY TYPOGRAPHY
+// ========================================
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+
+// ========================================
+// HEADING TYPOGRAPHY
+// ========================================
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, var(--font-size-h1));
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3.5vw, var(--font-size-h2));
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+}
+
+
+// ========================================
+// PARAGRAPHS
+// ========================================
+
+p {
+  margin-bottom: 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+
+// ========================================
+// TEXT ELEMENTS
+// ========================================
+
+strong,
+b {
+  font-weight: var(--font-weight-bold);
+}
+
+small {
+  font-size: 0.875rem;
+}
+
+
+// ========================================
+// TEXT SELECTION
+// ========================================
+
+::selection {
+  color: var(--color-text);
+  background-color: var(--color-primary-light);
+}
