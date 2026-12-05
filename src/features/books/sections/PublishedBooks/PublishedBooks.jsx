@@ -8,7 +8,7 @@ const PublishedBooks = () => {
       id: 1,
       title: "Book Title",
       description: "A short introduction to the book will appear here.",
-      cover: "/public/images/Books/Book1.png",
+      cover: "images/Books/Book1.png",
       amazonUrl: "#",
     },
   ];

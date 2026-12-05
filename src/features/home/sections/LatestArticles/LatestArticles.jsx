@@ -7,19 +7,19 @@ const articles = [
     id: 1,
     title: "Peace Within",
     description: "Discover the importance of finding peace within yourself.",
-    image: "/public/images/articles/articles1.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles1.png`,
   },
   {
     id: 2,
     title: "The Journey of Growth",
     description: "Small steps and meaningful changes lead to personal growth.",
-    image: "/public/images/articles/articles2.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles2.png`,
   },
   {
     id: 3,
     title: "Moments of Reflection",
     description: "Take a moment to reflect and understand life's deeper meaning.",
-    image: "/public/images/articles/articles3.png",
+    image: `${import.meta.env.BASE_URL}images/articles/articles3.png`,
   },
 ];
 

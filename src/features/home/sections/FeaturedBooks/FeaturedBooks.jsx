@@ -7,19 +7,19 @@ const books = [
     id: 1,
     title: "The Inner Journey",
     description: "A path to self-discovery and inner peace.",
-    image: "/public/images/Books/Book1.png",
+    image: `${import.meta.env.BASE_URL}images/Books/Book1.png`,
   },
   {
     id: 2,
     title: "Reform Yourself 2.0",
     description: "A practical guide to self-growth and change.",
-    image: "/public/images/Books/Book2.png",
+    image: `${import.meta.env.BASE_URL}images/Books/Book2.png`,
   },
   {
     id: 3,
     title: "Living in Harmony",
     description: "Balancing life, mind and relationships.",
-    image: "/public/images/Books/Book3.png",
+    image: `${import.meta.env.BASE_URL}images/Books/Book3.png`,
   },
 ];
 
@@ -62,7 +62,10 @@ const FeaturedBooks = () => {
                     Buy on Amazon
                   </Link>
 
-                  <Link to="/contact" className="featured-books__button featured-books__button--enquire">
+                  <Link
+                    to="/contact"
+                    className="featured-books__button featured-books__button--enquire"
+                  >
                     Enquire
                   </Link>
                 </div>
